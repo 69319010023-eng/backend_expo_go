@@ -1,5 +1,5 @@
 [
-  { "username": "69319010023", "password": "1234", "name": "นายสิรดนัย โสชัยยัน", "role": "student" },
+  { "username": "69319010023", "password": "expo1234", "name": "นายสิรดนัย โสชัยยัน", "role": "student" },
   { "username": "student2", "password": "expo1234", "name": "นักเรียน ทดลองสอง", "role": "student" },
   { "username": "student3", "password": "expo1234", "name": "นักเรียน ทดลองสาม", "role": "student" },
   { "username": "somchai", "password": "somchai01", "name": "สมชาย ใจดี", "role": "student" },
